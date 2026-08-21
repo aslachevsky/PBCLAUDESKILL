@@ -1,0 +1,22 @@
+# Los objetos PowerBuilder exportados DEBEN conservar CRLF y su codificacion
+# byte a byte (ANSI en targets viejos, UTF-8 con BOM en formato PBL-directorio
+# de PB 2022+). Marcarlos como binarios evita que git normalice finales de linea
+# o intente convertir la codificacion al clonar en otra maquina.
+*.sru -text
+*.srw -text
+*.srd -text
+*.srm -text
+*.srq -text
+*.srf -text
+*.srs -text
+*.sra -text
+*.pra -text
+*.srj -text
+*.pbl -text
+*.pblmeta -text
+*.orca -text
+
+# El resto de texto se normaliza normalmente
+*.md text
+*.json text
+*.ps1 text eol=crlf

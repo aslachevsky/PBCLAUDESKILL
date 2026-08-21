@@ -1,0 +1,24 @@
+{
+  "name": "pbclaudeskill",
+  "description": "Skills de Claude Code para proyectos PowerBuilder 2022+ del equipo",
+  "owner": {
+    "name": "aslachevsky",
+    "email": "slachevsky@gmail.com",
+    "url": "https://github.com/aslachevsky"
+  },
+  "plugins": [
+    {
+      "name": "powerbuilder",
+      "source": "./plugins/powerbuilder",
+      "displayName": "PowerBuilder Toolkit",
+      "description": "Estandarizacion visual, documentacion, analisis de impacto y asistente de desarrollo para PowerBuilder 2022+",
+      "version": "1.1.0",
+      "author": {
+        "name": "aslachevsky"
+      },
+      "repository": "https://github.com/aslachevsky/PBCLAUDESKILL",
+      "category": "development",
+      "tags": ["powerbuilder", "legacy", "sybase", "appeon", "documentacion"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "powerbuilder",
+  "displayName": "PowerBuilder Toolkit",
+  "description": "Estandarizacion visual, documentacion tecnica, analisis de codigo e impacto, y generacion de mantenedores para proyectos PowerBuilder 2022+",
+  "version": "1.1.0",
+  "author": {
+    "name": "aslachevsky",
+    "email": "slachevsky@gmail.com"
+  },
+  "homepage": "https://github.com/aslachevsky/PBCLAUDESKILL",
+  "repository": "https://github.com/aslachevsky/PBCLAUDESKILL",
+  "keywords": ["powerbuilder", "sybase", "appeon", "legacy", "datawindow"]
+}
